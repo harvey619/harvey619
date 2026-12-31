@@ -1,14 +1,10 @@
 <p>
   <a href="https://hk.harveycodes.com">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark-still.webp">
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-phone-light-still.webp">
-      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.webp">
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.webp">
       <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.webp">
       <source media="(max-width: 600px)" srcset="assets/banner-phone-light.webp">
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-      <img src="assets/banner-light.webp" width="100%" alt="I ship production systems, not prototypes. Harvey Singh, AI and full-stack engineer. A portrait of Harvey built from small 3D tiles.">
+      <img src="assets/banner-light.webp" width="100%" alt="I ship production systems, not prototypes. Harvey Singh, AI and full-stack engineer.">
     </picture>
   </a>
 </p>
