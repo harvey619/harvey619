@@ -1,10 +1,14 @@
 <p>
   <a href="https://hk.harveycodes.com">
     <picture>
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.webp">
-      <source media="(max-width: 600px)" srcset="assets/banner-phone-light.webp">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-      <img src="assets/banner-light.webp" width="100%" alt="I ship production systems, not prototypes. Harvey Singh, AI and full-stack engineer.">
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.webp">
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-phone-light.webp">
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light.webp">
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg">
+      <source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <img src="assets/banner-light.svg" width="100%" alt="I ship production systems, not prototypes. Harvey Singh, AI and full-stack engineer.">
     </picture>
   </a>
 </p>
