@@ -1,20 +1,79 @@
-<!-- ============ BANNER ============ -->
+<p>
+  <a href="https://hk.harveycodes.com">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark-still.webp">
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-phone-light-still.webp">
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-still.webp">
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.webp">
+      <source media="(max-width: 600px)" srcset="assets/banner-phone-light.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+      <img src="assets/banner-light.webp" width="100%" alt="I ship production systems, not prototypes. Harvey Singh, AI and full-stack engineer. A portrait of Harvey built from small 3D tiles.">
+    </picture>
+  </a>
+</p>
+
+AI and full-stack engineer in Hong Kong. Six years across FinTech, SaaS and EdTech, now building LLM applications, agent tooling and automation.
+
+**[Portfolio](https://hk.harveycodes.com)** &nbsp;&nbsp; **[Resume](https://hk.harveycodes.com/resume)** &nbsp;&nbsp; **[LinkedIn](https://linkedin.com/in/harveyss)** &nbsp;&nbsp; **[YouTube](https://youtube.com/@harveyreturn)** &nbsp;&nbsp; **[Email](mailto:harveyworkhk@gmail.com)**
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hk.harveycodes.com/projects/the-asset-voting-platform"><img src="assets/work/the-asset.webp" width="100%" alt="The Asset app on a phone, beside the words Financial and ESG intelligence for decision makers"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/the-asset-voting-platform">The Asset</a></b>
+      <br>Voting platform and app behind a financial publisher's rankings. Team of four, 5,000+ users.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hk.harveycodes.com/projects/stockdash"><img src="assets/work/stockdash.webp" width="100%" alt="StockDash home page with a brass and glass market globe"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/stockdash">StockDash</a></b>
+      <br>Research desk for stocks, ETFs and crypto. AI explains the numbers, code calculates them. <a href="https://stocks.harveycodes.com">Open&nbsp;it</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hk.harveycodes.com/projects/finsight"><img src="assets/work/finsight.webp" width="100%" alt="FinSight HK home page: Price a Hong Kong business before you sign anything"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/finsight">FinSight HK</a></b>
+      <br>Describe a business and a Hong Kong district, get a financial model that shows its working. <a href="https://financialevaluator.vercel.app">Try&nbsp;it</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hk.harveycodes.com/projects/codeshare"><img src="assets/work/codeshare.webp" width="100%" alt="Codeshare screens floating above keycaps that spell together"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/codeshare">Codeshare</a></b>
+      <br>One link for the whole class: code, prompts, files, an AI helper and 21 tools. <a href="https://harveycodes.com/about">Try&nbsp;it</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hk.harveycodes.com/projects/type-race"><img src="assets/work/type-race.webp" width="100%" alt="Type Race: animal drivers racing karts across a giant keyboard in space"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/type-race">Type Race</a></b>
+      <br>A 60-second 3D typing race that turns your slowest keys into the next track. <a href="https://harveycodes.com/type">Play&nbsp;it</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hk.harveycodes.com/projects/project-showcase"><img src="assets/work/project-showcase.webp" width="100%" alt="Student Project Showcase with a grid of coloured tiles, one per project"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/project-showcase">Project Showcase</a></b>
+      <br>150+ projects my trainees shipped, all playable, on one board. <a href="https://preface.harveycodes.com">Browse&nbsp;it</a>
+    </td>
+  </tr>
+</table>
+
+## Teaching
+
+I also teach. 380+ professionals trained in applied AI and software engineering at Preface since 2020, and [150+ of their projects](https://preface.harveycodes.com) taken from idea to live deployment.
+
+## Stack
+
+<table>
+  <tr><td><b>Web</b></td><td>Next.js, React, Vue, Laravel, Django, Node.js</td></tr>
+  <tr><td><b>Mobile</b></td><td>SwiftUI, Jetpack Compose, Flutter, React Native</td></tr>
+  <tr><td><b>AI</b></td><td>LLM applications, agent tooling, Python, TensorFlow</td></tr>
+  <tr><td><b>Data and infra</b></td><td>PostgreSQL, MySQL, Supabase, Firebase, AWS, Docker</td></tr>
+</table>
+
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harvey619/harvey619/main/assets/dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harvey619/harvey619/main/assets/light.svg" />
-  <img alt="Harvey Singh — Full Stack Engineer, Web / Mobile / AI" src="https://raw.githubusercontent.com/harvey619/harvey619/main/assets/dark.svg" width="100%" />
-</picture>
-
-<a href="https://linkedin.com/in/harveyss"><img src="https://img.shields.io/badge/LinkedIn-0A101F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjUgMHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://harveyss.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;&nbsp;<a href="https://harvey-preface.vercel.app"><img src="https://img.shields.io/badge/Teaching-0A101F?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="Teaching" /></a>&nbsp;&nbsp;<a href="https://youtube.com/@harveyreturn"><img src="https://img.shields.io/badge/YouTube-0A101F?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>&nbsp;&nbsp;<a href="mailto:harveyworkhk@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A101F?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=harvey619&background=0A101F&border=1F2937&stroke=1F2937&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6B7280&border_radius=10)](https://github.com/harvey619)
-
-<img width="49%" src="https://github-readme-stats-eight-lemon-23.vercel.app/api?username=harvey619&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&bg_color=0A101F&title_color=22D3EE&text_color=E5E7EB&icon_color=10B981&border_color=1F2937&border_radius=10" alt="Harvey's GitHub stats" />
-<img width="49%" src="https://github-readme-stats-eight-lemon-23.vercel.app/api/top-langs?username=harvey619&layout=compact&langs_count=8&bg_color=0A101F&title_color=22D3EE&text_color=E5E7EB&icon_color=10B981&border_color=1F2937&border_radius=10" alt="Top languages" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harvey619/harvey619/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harvey619/harvey619/output/snake-light.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/harvey619/harvey619/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harvey619/harvey619/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/harvey619/harvey619/output/snake-light.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph">
 </picture>
