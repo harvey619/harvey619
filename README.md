@@ -1,12 +1,6 @@
 <p>
   <a href="https://hk.harveycodes.com">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.webp">
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/banner-phone-light.webp">
-      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light.webp">
-      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg">
-      <source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
       <img src="assets/banner-light.svg" width="100%" alt="I ship production systems, not prototypes. Harvey Singh, Forward Deployed Engineer, Senior Full-Stack Developer, Lead AI Consultant and Instructor.">
     </picture>
