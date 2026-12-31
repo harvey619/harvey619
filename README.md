@@ -13,43 +13,72 @@ AI and full-stack engineer in Hong Kong. Six years across FinTech, SaaS and EdTe
 
 ## Selected work
 
+Products shipped for real companies, and the tools I teach with.
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://hk.harveycodes.com/projects/the-asset-voting-platform"><img src="assets/work/the-asset.webp" width="100%" alt="The Asset app on a phone, beside the words Financial and ESG intelligence for decision makers"></a>
       <br><b><a href="https://hk.harveycodes.com/projects/the-asset-voting-platform">The Asset</a></b>
-      <br>Voting platform and app behind a financial publisher's rankings. Team of four, 5,000+ users.
+      <br>Awards voting, events, magazine and mobile apps for a financial publisher. 5,000+ app users. I led the team of four.
+      <br><sub>Laravel, Livewire, MySQL, AWS, SwiftUI, Jetpack Compose</sub>
+      <br><a href="https://www.theasset.com">theasset.com</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://hk.harveycodes.com/projects/stockdash"><img src="assets/work/stockdash.webp" width="100%" alt="StockDash home page with a brass and glass market globe"></a>
-      <br><b><a href="https://hk.harveycodes.com/projects/stockdash">StockDash</a></b>
-      <br>Research desk for stocks, ETFs and crypto. AI explains the numbers, code calculates them. <a href="https://stocks.harveycodes.com">Open&nbsp;it</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://hk.harveycodes.com/projects/finsight"><img src="assets/work/finsight.webp" width="100%" alt="FinSight HK home page: Price a Hong Kong business before you sign anything"></a>
-      <br><b><a href="https://hk.harveycodes.com/projects/finsight">FinSight HK</a></b>
-      <br>Describe a business and a Hong Kong district, get a financial model that shows its working. <a href="https://financialevaluator.vercel.app">Try&nbsp;it</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://hk.harveycodes.com/projects/codeshare"><img src="assets/work/codeshare.webp" width="100%" alt="Codeshare screens floating above keycaps that spell together"></a>
-      <br><b><a href="https://hk.harveycodes.com/projects/codeshare">Codeshare</a></b>
-      <br>One link for the whole class: code, prompts, files, an AI helper and 21 tools. <a href="https://harveycodes.com/about">Try&nbsp;it</a>
+      <a href="https://hk.harveycodes.com/projects/ansr-accountants"><img src="assets/work/ansr.webp" width="100%" alt="ANSR Accountants home page: Hand us the slips, we will file your taxes"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/ansr-accountants">ANSR Accountants</a></b>
+      <br>Client portal and admin system for a Canadian accounting firm: tax intake, documents, invoices and messages in one place.
+      <br><sub>Next.js, TypeScript, Prisma, PostgreSQL</sub>
+      <br><a href="https://www.ansrcpa.ca">ansrcpa.ca</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://hk.harveycodes.com/projects/type-race"><img src="assets/work/type-race.webp" width="100%" alt="Type Race: animal drivers racing karts across a giant keyboard in space"></a>
-      <br><b><a href="https://hk.harveycodes.com/projects/type-race">Type Race</a></b>
-      <br>A 60-second 3D typing race that turns your slowest keys into the next track. <a href="https://harveycodes.com/type">Play&nbsp;it</a>
+      <a href="https://hk.harveycodes.com/projects/geowitness"><img src="assets/work/geowitness.webp" width="100%" alt="Geowitness app screens: a map of saved places, a video player with comments, and the contribute screen"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/geowitness">Geowitness</a></b>
+      <br>Social video app for local events, shipped to the App Store. Pick a place and date on the map, watch what people filmed. Built at TheCodingMachine.
+      <br><sub>Flutter, Symfony, GraphQL, Vue, Docker</sub>
+      <br><a href="https://www.geowitness.com">geowitness.com</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hk.harveycodes.com/projects/desiregift"><img src="assets/work/desiregift.webp" width="100%" alt="desiregift.com home page: Find that perfect gift"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/desiregift">DesireAI</a></b>
+      <br>AI shopping product with paid plans. Ranks real gifts with buy links and explains each pick. I am technical lead for its founder.
+      <br><sub>Next.js, Supabase pgvector, Azure OpenAI, Stripe</sub>
+      <br><a href="https://desiregift.com">desiregift.com</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hk.harveycodes.com/projects/codeshare"><img src="assets/work/harveys.webp" width="100%" alt="Harveys classroom screens floating above keycaps that spell together"></a>
+      <br><b><a href="https://hk.harveycodes.com/projects/codeshare">Harveys Live Classroom</a></b>
+      <br>A whole coding class in one browser tab: live shared code, files, an AI helper and 21 tools. I teach on it.
+      <br><sub>Yjs, WebSockets, Cloudflare Durable Objects, WebAssembly</sub>
+      <br><a href="https://harveycodes.com/about">harveycodes.com</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://hk.harveycodes.com/projects/project-showcase"><img src="assets/work/project-showcase.webp" width="100%" alt="Student Project Showcase with a grid of coloured tiles, one per project"></a>
       <br><b><a href="https://hk.harveycodes.com/projects/project-showcase">Project Showcase</a></b>
-      <br>150+ projects my trainees shipped, all playable, on one board. <a href="https://preface.harveycodes.com">Browse&nbsp;it</a>
+      <br>150+ projects my trainees shipped, all playable, on one searchable board.
+      <br><sub>Next.js, React, TypeScript, Tailwind</sub>
+      <br><a href="https://preface.harveycodes.com">Browse it</a>
     </td>
   </tr>
+</table>
+
+Also live: [StockDash](https://stocks.harveycodes.com), a research desk for stocks and crypto. [FinSight HK](https://financialevaluator.vercel.app), financial models for Hong Kong businesses. [Type Race](https://harveycodes.com/type), a 3D typing game.
+
+## The systems behind a company
+
+The website is the visible part. This is the rest of what I have built or led, and where.
+
+<table>
+  <tr><td><b>Clients and CRM</b></td><td>Client records, document requests, who still owes what, admin roles, list export<br><a href="https://hk.harveycodes.com/projects/ansr-accountants">ANSR</a></td></tr>
+  <tr><td><b>Payments</b></td><td>Stripe subscriptions, invoices, bank transfer confirmation<br><a href="https://hk.harveycodes.com/projects/desiregift">DesireAI</a>, <a href="https://hk.harveycodes.com/projects/ansr-accountants">ANSR</a></td></tr>
+  <tr><td><b>Messaging</b></td><td>Client to firm messages, and live rooms where everyone types at once<br><a href="https://hk.harveycodes.com/projects/ansr-accountants">ANSR</a>, <a href="https://hk.harveycodes.com/projects/codeshare">Harveys</a></td></tr>
+  <tr><td><b>Events</b></td><td>Registration, QR check-in, live polls, Q&amp;A and in-room games<br><a href="https://hk.harveycodes.com/projects/the-asset-voting-platform">The Asset</a></td></tr>
+  <tr><td><b>Marketing</b></td><td>Daily newsletter to 100,000+ subscribers, sponsor and ad placement<br><a href="https://hk.harveycodes.com/projects/the-asset-voting-platform">The Asset</a></td></tr>
+  <tr><td><b>Back office</b></td><td>Customer service reporting, analytics, automation of repeat editorial work<br><a href="https://hk.harveycodes.com/projects/the-asset-voting-platform">The Asset</a></td></tr>
 </table>
 
 ## Teaching
